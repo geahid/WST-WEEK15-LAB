@@ -1,0 +1,7 @@
+USE wstlab;
+
+CREATE TABLE comments (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  author VARCHAR(60) NOT NULL,
+  body VARCHAR(200) NOT NULL
+);
