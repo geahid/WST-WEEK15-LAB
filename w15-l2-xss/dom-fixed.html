@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>DOM XSS (fixed)</title></head>
+<body>
+  <h1>Hello <span id="who"></span></h1>
+  <script>
+    var name = decodeURIComponent(location.hash.slice(1));
+    document.getElementById("who").textContent = name;
+  </script>
+</body>
+</html>
